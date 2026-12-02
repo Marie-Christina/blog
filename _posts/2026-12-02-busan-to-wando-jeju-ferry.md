@@ -142,3 +142,5 @@ We went in January and the weather was great, though we may have gotten lucky. E
 ## Arriving in Jeju
 
 The ferry lands on the north side of Jeju, near Jeju City, where there are lots of places to stay. We were staying on the south side, so we took a 40-minute taxi along winding roads to get there. Flying wouldn't have saved us that ride, since the airport is close to the ferry port, so that part is a wash too.
+
+If you try this route, let me know how it goes! We hope you enjoy it as much as we did.
