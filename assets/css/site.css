@@ -119,3 +119,15 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.015
   .post-body { font-size: 18px; }
   .glance { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Photos set into the text: tall photos float beside paragraphs on wider screens. */
+.post-body h2 { clear: both; }
+.post-body p.photo-left, .post-body p.photo-right { margin-bottom: 20px; }
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 20px; clear: both; }
+.photo-pair p { margin: 0; }
+.photo-pair em { display: block; text-align: center; font: 14px/1.4 var(--sans); color: var(--muted); margin-top: 8px; font-style: normal; }
+@media (min-width: 640px) {
+  .post-body p.photo-left { float: left; width: 36%; margin: 6px 26px 14px 0; }
+  .post-body p.photo-right { float: right; width: 36%; margin: 6px 0 14px 26px; }
+  .post-body p.photo-left em, .post-body p.photo-right em { text-align: left; }
+}
