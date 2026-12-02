@@ -39,6 +39,8 @@ We really wanted to take a ferry to Jeju, but the Busan ferry was cancelled a fe
 
 This route is for people with time. If you are slow-poking your way through South Korea, it's a unique way to get to Jeju. If you are on a schedule, just fly. Busan's airport is easy to reach and will get you there in about an hour.
 
+What about cost? A flight from Busan to Jeju runs about $20 to $50, usually without checked luggage. The bus (₩60,100 for the premium one we took) plus the cheapest ferry ticket (about ₩30,000) comes to roughly ₩90,000, or about $60. So the slow way costs a bit more, but once you add bag fees, the gap shrinks, and you get a whole new town out of it. If you have the time, I highly recommend it. We flew back to Seoul at the end of our trip, which was more convenient, but I'm so glad we took the ferry on the way over. It was unique, and we saw a part of South Korea we never would have otherwise.
+
 ## Finding the bus
 
 We have taken lots of intercity buses in Korea and found them lovely and well-maintained. Usually we just check Naver, then book on the bus sites. In smaller towns, though, the listings get hard to navigate because of the different bus companies and terminals.
@@ -71,6 +73,16 @@ The station was easy. I bought our tickets a few days ahead, we got to choose ou
 There are two types of bus. The premium buses (9:30 am and 3:00 pm) take about 4h15m and cost ₩60,100. The three standard buses make more stops, take about 5h40m and cost ₩42,200.
 
 Ours was a limousine bus with big, comfy reclining seats. There's one rest stop, but you only get 10 minutes: enough for the bathroom, not for hot food. The scenery is mostly highway, but it's quick and direct. Wando is the end of the line, so you can't miss your stop, and the small bus station is right in the middle of town.
+
+## A one-night plan for Wando
+
+1. Take the 9:30 am premium bus from Sasang and arrive in Wando around 1:45 pm.
+2. Drop your bags at the hotel.
+3. Stroll the waterfront. Grab a coffee or a snack at [Venezia Coffee](https://maps.app.goo.gl/Co3xpQYjhiEAcvsp8) or I'm Bean, check out the seafood drying in the sun, and take in the harbor views.
+4. Stop at the [Wandonesia](https://www.google.com/maps/place/%EC%99%84%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84/data=!3m1!4b1!4m7!3m6!1s0x3572e5a6c02b6539:0x10468bf75570fe93!5m2!4m1!1i2!16s%2Fg%2F1tj7bz4x) gift shop for cute stickers, local beer and snacks, and postcards.
+5. Before sunset, ride the monorail up to Wando tower. Have some abalone bread and loquat juice, and if you're feeling wild, try the little zipline.
+6. Have dinner at a local seafood restaurant.
+7. In the morning, grab coffee at a cafe across from the ferry terminal, then catch the morning ferry to Jeju.
 
 ## Wando: stay a night (or a few)
 
@@ -125,4 +137,10 @@ This was MUCH better than flying. The scenery is lovely, and the Korean ferry ex
 
 There's a small dining area with a Starbucks and a noodle shop that also sells drinks and beer, and we found a seat the whole time. Lots of people bring their own snacks and eat them in the shared floor rooms. There's also chair seating inside where you can watch whatever movie they decide to play (Spider-Man was on during our crossing).
 
-Our crossing was very smooth and easy, and we really enjoyed just milling around on the deck. In bad weather, though, I could see it getting crowded. The ferry is big, but most people were outside because of the nice weather, and if they all went inside, it could get a little squished.
+We went in January and the weather was great, though we may have gotten lucky. Even in the sunshine, I was glad I had my big jacket on deck. Our crossing was very smooth and easy, and we really enjoyed just milling around outside. In bad weather, though, I could see it getting crowded. The ferry is big, but most people were outside because of the nice weather, and if they all went inside, it could get a little squished.
+
+## Arriving in Jeju
+
+The ferry lands on the north side of Jeju, near Jeju City, where there are lots of places to stay. We were staying on the south side, so we took a 40-minute taxi along winding roads to get there. Flying wouldn't have saved us that ride, since the airport is close to the ferry port, so that part is a wash too.
+
+If you try this route, let me know how it goes! We hope you enjoy it as much as we did.
