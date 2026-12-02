@@ -14,8 +14,10 @@ glance:
     value: "Bad Gastein, Austria"
   - label: "Best For"
     value: "Breaking up Munich to Bled by train"
+  - label: "Train Time"
+    value: "About 3 hours from Munich, then about 3 more to Bled"
   - label: "My Stay"
-    value: "One night, in autumn"
+    value: "One night, in late September"
   - label: "Costs"
     value: "Gondola €39 (€31.50 online), Felsentherme 3 hours €35"
 ---
@@ -31,8 +33,12 @@ There's one direct train a day from Munich to Bled. Miss it, and you have to cha
 Villach. I didn't want to roll into Bled late at night or spend a night in Villach, so I
 broke the trip in the Austrian Alps.
 
+For timing: the direct train leaves Munich around 10 a.m. and takes about five and a half
+hours. If you stop over, it's about 3 hours from Munich to Bad Gastein, then about another
+3 hours on to Bled.
+
 The Austrian Alps are known for their thermal spas. Especially in the 1800s, they were a
-retreat for some of Europe's trendiest and richest. As they were so popular in the past,
+retreat for European royalty, statesmen and composers. As they were so popular in the past,
 there are plenty of spa towns to choose from on your way, and most trains stop at these
 small stations. I chose Bad Gastein for the convenience: it has a newly renovated spa and
 easy-to-reach day hikes just steps from the train station.
@@ -43,7 +49,8 @@ Bad Gastein is on a hill. A steep hill.
 
 My hotel was at the very bottom of the hill. Don't do this with a large suitcase. Getting
 down there was annoying, and there are very few taxis, maybe none, in the area during the
-autumn shoulder season. I would recommend booking a hotel close to the station if possible.
+autumn shoulder season. I would recommend booking a hotel close to the station if possible. There is also nowhere to
+store luggage near the station. I checked. Believe me.
 
 This is really a choice of convenience vs. ambiance, as at the bottom of the hill you will
 be rewarded with a beautiful town in pastel colors that feels like you have gone back in
