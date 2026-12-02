@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{% assign featured = site.posts | where: "featured", true | first | default: site.posts.first %}
+<div class="wrap">
+  <a class="feature" href="{{ featured.url | relative_url }}">
+    <span class="feature-photo">{% include photo.html post=featured %}</span>
+    <span class="feature-text">
+      {% include kicker.html post=featured %}
+      <h1>{{ featured.title }}</h1>
+      <p>{{ featured.subtitle }}</p>
+    </span>
+  </a>
+
+  <div class="home-grid">
+    <section aria-labelledby="latest">
+      <h2 class="section-label" id="latest">Latest</h2>
+      {% for post in site.posts %}{% if post.url != featured.url %}{% include row.html post=post %}{% endif %}{% endfor %}
+    </section>
+    <aside aria-labelledby="places">
+      <h2 class="section-label" id="places">Places</h2>
+      {% for c in site.data.countries %}
+      {% assign n = site.posts | where: "country", c.slug | size %}
+      <a class="place" href="{{ '/posts/country-' | append: c.slug | append: '.html' | relative_url }}">
+        <span class="place-photo">{% if c.hero %}<img src="{{ c.hero | relative_url }}" alt="" loading="lazy">{% endif %}</span>
+        <span><b>{{ c.name }}</b><small>{{ n }} post{% if n != 1 %}s{% endif %}</small></span>
+      </a>
+      {% endfor %}
+      <div class="about-blurb">
+        <p>{{ site.description }}</p>
+        <a href="{{ '/posts/about.html' | relative_url }}">About this blog</a>
+      </div>
+    </aside>
+  </div>
+</div>

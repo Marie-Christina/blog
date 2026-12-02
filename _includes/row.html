@@ -1,0 +1,9 @@
+<a class="row" href="{{ include.post.url | relative_url }}">
+  <span class="row-text">
+    {% include kicker.html post=include.post %}
+    <h3>{{ include.post.title }}</h3>
+    <p>{{ include.post.subtitle }}</p>
+    <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%b %-d, %Y" }}</time>
+  </span>
+  <span class="row-photo">{% include photo.html post=include.post %}</span>
+</a>

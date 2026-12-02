@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% assign posts = site.posts | where: "category", page.category_name %}
+<div class="wrap country">
+  {% assign t = site.categories_menu | where: "name", page.category_name | first %}
+  <h1>{{ page.title }}</h1>
+  {% if t.blurb %}<p class="intro">{{ t.blurb }}</p>{% endif %}
+  <div class="tiles-head"><h2>{{ posts | size }} post{% if posts.size != 1 %}s{% endif %}</h2></div>
+  {% if posts.size == 0 %}<p class="intro">Nothing here yet.</p>{% endif %}
+  <div class="tiles">
+    {% for post in posts %}<div>{% include tile.html post=post %}</div>{% endfor %}
+  </div>
+</div>

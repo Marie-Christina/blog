@@ -1,0 +1,45 @@
+title: "Postcards & Passport Stamps"
+tagline: "Long stays, smarter side trips, and the travel days in between."
+description: "A digital nomad's journal: month-long stays in cities like Seoul and Bangkok, side trips done a smarter way, airports and lounges, and wellness finds along the way."
+author: Chrissy
+url: "https://blog.bychrissy.co"
+lang: en
+
+# Keep the old post links working: /posts/<file-name>.html
+permalink: /posts/:title.html
+
+# Topics shown in the menu. A post's `category` must match one of these names.
+# A topic only appears in the menu once it has at least one post.
+categories_menu:
+  - name: Long Stays
+    slug: long-stays
+    blurb: Living in a city for weeks or months as a digital nomad.
+  - name: Side Trips
+    slug: side-trips
+    blurb: Short trips out of a base, and the smarter ways to do them.
+  - name: Travel Days
+    slug: travel-days
+    blurb: Airports, lounges and getting from A to B.
+  - name: Wellness
+    slug: wellness
+    blurb: Clinics, spas and skin care, reviewed honestly.
+
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - "Blog Posts"
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
