@@ -6,8 +6,8 @@ published: false
 country: south-korea
 category: Side Trips
 place: "Busan → Wando → Jeju"
-image: /images/wando/ferry-deck.jpg
-image_alt: "Leaving Wando on the morning ferry, with Wando tower on the hill"
+image: /images/wando/wando-landscape.jpg
+image_alt: "Wando harbor at sunset from Wando tower, with the Jeju ferry docked on the right"
 tags: [travel, korea, busan, wando, jeju, ferry, bus]
 glance:
   - label: "Route"
@@ -102,9 +102,6 @@ The one thing you shouldn't miss is Wando tower. The little monorail car up is s
 {: .photo}
 </div>
 
-![Wando harbor and islands at sunset, with the Jeju ferry docked](/images/wando/wando-landscape.jpg)
-*Wando harbor at sunset, with the Jeju ferry docked on the right.*
-{: .photo-right}
 
 Would we go back? Absolutely. My husband loved the small fishing-town vibe, and we'd love to try more restaurants and seaside cafes. The seaweed museum was under construction while we were there, so that's on the list too, along with the Wando International Seaweed Expo. A preview expo ran May 2 to 7, 2026, and drew about 187,000 visitors. The full expo is planned for April 21 to May 14, 2028. Next time, I also want to take the small ferries out to the islands we could see from our balcony and cycle them.
 
@@ -113,6 +110,9 @@ Would we go back? Absolutely. My husband loved the small fishing-town vibe, and 
 Hanil Express runs the ferry, leaving Wando at 2:30 am, 9:20 am and 3:00 pm, with fewer sailings on weekends. The crossing takes about 2 hours 40 minutes. We took the morning ferry and walked to the terminal from our hotel. The town is flat, so you could drag a suitcase from most places, or take a quick taxi.
 
 We booked at the terminal, and you'll need your passport to buy tickets. The ticket office was sometimes closed and we had to go back a few times, but once they sent us up to the operations office, and the staff there got us tickets. They were incredibly nice. Going in person won again, and I think we were among the only foreigners on board!
+
+![The open deck of the ferry leaving Wando, with Wando tower on the hill](/images/wando/ferry-deck.jpg)
+*Leaving Wando on the morning ferry. You can spot the tower on the hill.*
 
 ![Luggage storage shelves on the ferry](/images/wando/ferry-luggage-storage.jpg)
 *Luggage storage, just to the right as you board.*
