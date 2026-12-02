@@ -62,8 +62,8 @@ time.
 
 ## Hotel Mozart
 
-![Chrissy with a beer on her Hotel Mozart balcony, mountains behind](/images/posts/bad-gastein-balcony.jpg)
-*Fresh beer from the bar downstairs, on my balcony at Hotel Mozart.*
+![A glass of Kaiser beer held up over the Hotel Mozart balcony railing, forested mountains behind](/images/posts/bad-gastein-balcony-beer.jpg)
+*Fresh Kaiser on tap from the bar downstairs, with the view from my balcony at Hotel Mozart.*
 {: .photo-left}
 
 I stayed at the Hotel Mozart, which has large, spacious rooms and a traditional restaurant
