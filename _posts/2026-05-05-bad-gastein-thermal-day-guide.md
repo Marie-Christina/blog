@@ -20,6 +20,13 @@ glance:
     value: "Gondola €39 (€31.50 online), Felsentherme 3 hours €35"
 ---
 
+**TL;DR:** Missed the one direct train from Munich to Bled? Skip the late arrival or the
+night in Villach and stop overnight in Bad Gastein instead. Book a hotel near the station
+(there are almost no taxis), ride the Stubnerkogel gondola up, hike down in under an hour,
+and finish with three hours in the Felsentherme thermal baths before your train.
+
+## Why I Stopped
+
 There's one direct train a day from Munich to Bled. Miss it, and you have to change in
 Villach. I didn't want to roll into Bled late at night or spend a night in Villach, so I
 broke the trip in the Austrian Alps.
@@ -30,7 +37,7 @@ there are plenty of spa towns to choose from on your way, and most trains stop a
 small stations. I chose Bad Gastein for the convenience: it has a newly renovated spa and
 easy-to-reach day hikes just steps from the train station.
 
-## The Hill
+## The Hill (and Where to Stay)
 
 Bad Gastein is on a hill. A steep hill.
 
@@ -59,7 +66,7 @@ open. Again, this town is very sleepy in the fall and there weren't many people 
 that means you get the Gasteiner waterfall all to yourself! One lovely feature is the many
 walking paths around town that follow this multi-tiered waterfall.
 
-## Stubnerkogel
+## Stubnerkogel Gondola and Hike
 
 After checking out the waterfall, I walked back up the steep hill toward the train station,
 where you will find the Stubnerkogelbahn. This gondola takes you up into the surrounding
@@ -74,7 +81,7 @@ My hike was simply hiking back down to the train station via the numerous switch
 cows. There is even a sign that says to beware of these (seemingly?) docile creatures! It
 was an easy hike and took just under an hour.
 
-## Felsentherme
+## Felsentherme Thermal Baths
 
 My last stop was across the street at the Felsentherme. Part indoor and part outdoor, it
 provides plenty of space to stretch out and relax. It has been recently rebuilt, so the
