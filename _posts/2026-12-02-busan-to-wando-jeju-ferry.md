@@ -2,7 +2,6 @@
 title: "Busan to Jeju the Slow Way: Bus to Wando, Then the Ferry"
 subtitle: "The direct bus no app wants to show you, a night in an abalone town, and the ferry across."
 date: 2026-12-02
-published: false
 country: south-korea
 category: Side Trips
 place: "Busan → Wando → Jeju"
