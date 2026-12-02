@@ -4,7 +4,7 @@ subtitle: "The direct bus no app wants to show you, a night in an abalone town, 
 date: 2026-12-02
 published: false
 country: south-korea
-category: Travel Days
+category: Side Trips
 place: "Busan → Wando → Jeju"
 image: /images/wando/ferry-deck.jpg
 image_alt: "The open deck of the ferry leaving Wando, with Wando tower on the hill"
