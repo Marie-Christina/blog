@@ -47,6 +47,10 @@ easy-to-reach day hikes just steps from the train station.
 
 Bad Gastein is on a hill. A steep hill.
 
+![Bad Gastein seen from the gondola station, hotels stepping down the hillside](/images/posts/bad-gastein-hill-from-station.jpg)
+*The view from the station. Everything in town is downhill from here, including my hotel.*
+{: .photo-right}
+
 My hotel was at the very bottom of the hill. Don't do this with a large suitcase. Getting
 down there was annoying, and there are very few taxis, maybe none, in the area during the
 autumn shoulder season. I would recommend booking a hotel close to the station if possible. There is also nowhere to
@@ -56,10 +60,11 @@ This is really a choice of convenience vs. ambiance, as at the bottom of the hil
 be rewarded with a beautiful town in pastel colors that feels like you have gone back in
 time.
 
-![Bad Gastein seen from the gondola station, hotels stepping down the hillside](/images/posts/bad-gastein-hill-from-station.jpg)
-*The view from the station. Everything in town is downhill from here, including my hotel.*
-
 ## Hotel Mozart
+
+![Chrissy with a beer on her Hotel Mozart balcony, mountains behind](/images/posts/bad-gastein-balcony.jpg)
+*Fresh beer from the bar downstairs, on my balcony at Hotel Mozart.*
+{: .photo-left}
 
 I stayed at the Hotel Mozart, which has large, spacious rooms and a traditional restaurant
 downstairs. I also chose it because it had the Belle Époque architecture that I wanted to
@@ -69,28 +74,27 @@ I got in quite late and decided to have brotzeit in my room (the food at the res
 looked good, but I wanted something easy), and picked up some fresh beer on tap from the bar
 to enjoy as I watched the sunset over the Alps from my balcony.
 
-![Chrissy with a beer on her Hotel Mozart balcony, mountains behind](/images/posts/bad-gastein-balcony.jpg)
-*Fresh beer from the bar downstairs, on my balcony at Hotel Mozart.*
-
 ## Morning at the Waterfall
+
+![The Gasteiner waterfall falling through the center of town](/images/posts/bad-gastein-waterfall.jpg)
+*The Gasteiner waterfall runs right through the middle of town. In late September, I had it to myself.*
+{: .photo-right}
 
 In the morning, I did a quick town walk. Lots of the shops open late, but a few cafes were
 open. Again, this town is very sleepy in the fall and there weren't many people around, but
 that means you get the Gasteiner waterfall all to yourself! One lovely feature is the many
 walking paths around town that follow this multi-tiered waterfall.
 
-![The Gasteiner waterfall falling through the center of town](/images/posts/bad-gastein-waterfall.jpg)
-*The Gasteiner waterfall runs right through the middle of town. In late September, I had it to myself.*
-
 ## Stubnerkogel Gondola and Hike
+
+![Orange Stubnerkogelbahn gondolas climbing over green meadows](/images/posts/bad-gastein-gondola.jpg)
+*Riding the Stubnerkogelbahn up from the station.*
+{: .photo-left}
 
 After checking out the waterfall, I walked back up the steep hill toward the train station,
 where you will find the Stubnerkogelbahn. This gondola takes you up into the surrounding
 mountains, where you can access lots of hiking trails. A ticket is 39 euros (31.50 if you
 buy online).
-
-![Orange Stubnerkogelbahn gondolas climbing over green meadows](/images/posts/bad-gastein-gondola.jpg)
-*Riding the Stubnerkogelbahn up from the station.*
 
 Since I was on a timeline, I went up to the viewing platforms for a 360-degree view and had
 a beer at the alpine restaurant, but there is so much more here if you have time! There is
@@ -103,13 +107,21 @@ My hike was simply hiking back down to the train station via the numerous switch
 cows. There is even a sign that says to beware of these (seemingly?) docile creatures! It
 was an easy hike and took just under an hour.
 
+<div class="photo-pair" markdown="1">
 ![Yellow sign warning hikers about grazing livestock, Bad Gastein in the valley below](/images/posts/bad-gastein-cow-sign.jpg)
 *The cow warning sign, with Bad Gastein in the valley below.*
+{: .photo}
 
 ![Dirt trail switchbacking down the mountain under a gondola](/images/posts/bad-gastein-hike-down.jpg)
 *The trail down, with the gondola for company. It took me just under an hour.*
+{: .photo}
+</div>
 
 ## Felsentherme Thermal Baths
+
+![Felsentherme outdoor pool seen through the windows of the indoor lounge](/images/posts/bad-gastein-felsentherme.jpg)
+*Looking out at the outdoor pools from the indoor lounge. Outside is where I spent most of my three hours.*
+{: .photo-right}
 
 My last stop was across the street at the Felsentherme. Part indoor and part outdoor, it
 provides plenty of space to stretch out and relax. It has been recently rebuilt, so the
@@ -118,9 +130,6 @@ facilities are quite modern and very sleek!
 I bought the three-hour ticket (35 euros as of 2026) and also rented a swimsuit because I
 forgot mine! There are changing rooms with lockers for clothes and, of course, you should
 shower and clean yourself before getting into the thermal baths.
-
-![Felsentherme outdoor pool seen through the windows of the indoor lounge](/images/posts/bad-gastein-felsentherme.jpg)
-*Looking out at the outdoor pools from the indoor lounge. Outside is where I spent most of my three hours.*
 
 The indoor area was spacious with plenty of lounge chairs, as well as an area for children
 to play. I spent most of my time outside, however, moving from pool to pool and admiring the
