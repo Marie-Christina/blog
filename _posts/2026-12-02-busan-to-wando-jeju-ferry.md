@@ -78,8 +78,8 @@ Ours was a limousine bus with big, comfy reclining seats. There's one rest stop,
 
 1. Take the 9:30 am premium bus from Sasang and arrive in Wando around 1:45 pm.
 2. Drop your bags at the hotel.
-3. Stroll the waterfront. Grab a coffee or a snack at Venezia Coffee or I'm Bean, check out the seafood drying in the sun, and take in the harbor views.
-4. Stop at the Wandonesia gift shop for cute stickers, local beer and snacks, and postcards.
+3. Stroll the waterfront. Grab a coffee or a snack at [Venezia Coffee](https://maps.app.goo.gl/Co3xpQYjhiEAcvsp8) or I'm Bean, check out the seafood drying in the sun, and take in the harbor views.
+4. Stop at the [Wandonesia](https://www.google.com/maps/place/%EC%99%84%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84/data=!3m1!4b1!4m7!3m6!1s0x3572e5a6c02b6539:0x10468bf75570fe93!5m2!4m1!1i2!16s%2Fg%2F1tj7bz4x) gift shop for cute stickers, local beer and snacks, and postcards.
 5. Before sunset, ride the monorail up to Wando tower. Have some abalone bread and loquat juice, and if you're feeling wild, try the little zipline.
 6. Have dinner at a local seafood restaurant.
 7. In the morning, grab coffee at a cafe across from the ferry terminal, then catch the morning ferry to Jeju.
