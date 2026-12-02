@@ -1,0 +1,14 @@
+{%- comment -%}
+  Comments box shown under every post (Hyvor Talk).
+  It stays hidden until `hyvor_talk_website_id` is set in _config.yml.
+  Every comment waits for approval in the Hyvor console before it appears.
+  Turn off comments on one post with `comments: false` in its front matter.
+{%- endcomment -%}
+{% if site.hyvor_talk_website_id and page.comments != false %}
+<section class="comments" id="comments">
+  <h2 class="section-label">Comments</h2>
+  <p class="comments-note">Questions about getting there, costs or timing are welcome. Comments appear after I've read them.</p>
+  <hyvor-talk-comments website-id="{{ site.hyvor_talk_website_id }}" page-id="{{ page.url }}" page-title="{{ page.title | escape }}" page-url="{{ page.url | absolute_url }}"></hyvor-talk-comments>
+  <script async type="module" src="https://talk.hyvor.com/embed/embed.js"></script>
+</section>
+{% endif %}

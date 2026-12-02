@@ -131,3 +131,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.015
   .post-body p.photo-right { float: right; width: 36%; margin: 6px 0 14px 26px; }
   .post-body p.photo-left em, .post-body p.photo-right em { text-align: left; }
 }
+
+/* Comments */
+.comments { margin-top: 48px; padding-top: 8px; border-top: 1px solid var(--rule); }
+.comments-note { color: var(--muted); font-size: 15px; margin: 0 0 16px; }

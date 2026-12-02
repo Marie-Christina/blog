@@ -24,6 +24,10 @@ categories_menu:
     slug: wellness
     blurb: Clinics, spas and skin care, reviewed honestly.
 
+# Comments (Hyvor Talk). Paste the website ID from talk.hyvor.com/console here.
+# Leave it empty to hide the comment box on every post.
+hyvor_talk_website_id:
+
 defaults:
   - scope: { type: posts }
     values: { layout: post }
