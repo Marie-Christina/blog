@@ -7,7 +7,7 @@ country: south-korea
 category: Side Trips
 place: "Busan → Wando → Jeju"
 image: /images/wando/ferry-deck.jpg
-image_alt: "The open deck of the ferry leaving Wando, with Wando tower on the hill"
+image_alt: "Leaving Wando on the morning ferry, with Wando tower on the hill"
 tags: [travel, korea, busan, wando, jeju, ferry, bus]
 glance:
   - label: "Route"
@@ -76,20 +76,35 @@ Wando is a very small town. It smells like abalone and the ocean (great if you l
 We stayed at [Prague Hotel](https://maps.app.goo.gl/qU5RRQZHiwB2AWpP7), which I highly recommend for the view and huge rooms.
 
 ![Sunset view over Wando harbor from our hotel balcony](/images/wando/hotel-balcony-view.jpg)
+*Sunset from our balcony at Prague Hotel. This view alone is worth the stay.*
 
 Wando is abalone paradise. Unfortunately, I don't like abalone! But you can order every abalone dish you can imagine, from abalone porridge to abalone fried rice, so try the seafood restaurants along the water if that's your thing. Don't leave without trying the loquat cider, which Wando is famous for.
 
+<div class="photo-pair" markdown="1">
 ![Fish drying in the sun on the Wando waterfront](/images/wando/seafood-drying.jpg)
+*Fish drying in the sun along the harbor. You'll smell Wando before you see it.*
+{: .photo}
 
 ![Wando loquat cider](/images/wando/loquat-cider.jpg)
+*Loquat cider, Wando's local specialty. Sweet, fizzy and very good on a balcony.*
+{: .photo}
+</div>
 
 The one thing you shouldn't miss is Wando tower. The little monorail car up is so cute, and the views are unbeatable at sunset.
 
+<div class="photo-pair" markdown="1">
 ![Wando tower on the hill](/images/wando/wando-tower.jpg)
+*Wando tower, up on the hill above town.*
+{: .photo}
 
 ![The yellow monorail car up to Wando tower](/images/wando/wando-tower-monorail.jpg)
+*The little yellow monorail that takes you up. So cute.*
+{: .photo}
+</div>
 
 ![Wando harbor and islands at sunset, with the Jeju ferry docked](/images/wando/wando-landscape.jpg)
+*Wando harbor at sunset, with the Jeju ferry docked on the right.*
+{: .photo-right}
 
 Would we go back? Absolutely. My husband loved the small fishing-town vibe, and we'd love to try more restaurants and seaside cafes. The seaweed museum was under construction while we were there, so that's on the list too, along with the Wando International Seaweed Expo. A preview expo ran May 2 to 7, 2026, and drew about 187,000 visitors. The full expo is planned for April 21 to May 14, 2028. Next time, I also want to take the small ferries out to the islands we could see from our balcony and cycle them.
 
@@ -99,8 +114,8 @@ Hanil Express runs the ferry, leaving Wando at 2:30 am, 9:20 am and 3:00 pm, wit
 
 We booked at the terminal, and you'll need your passport to buy tickets. The ticket office was sometimes closed and we had to go back a few times, but once they sent us up to the operations office, and the staff there got us tickets. They were incredibly nice. Going in person won again, and I think we were among the only foreigners on board!
 
-![The open deck of the ferry leaving Wando, with Wando tower on the hill](/images/wando/ferry-deck.jpg)
+![Luggage storage shelves on the ferry](/images/wando/ferry-luggage-storage.jpg)
+*Luggage storage, just to the right as you board.*
+{: .photo-left}
 
 This was MUCH better than flying. The scenery is lovely, and the Korean ferry experience is different from anywhere else. With a regular ticket, you join everyone in big shared rooms where you just sit on the floor. There is luggage storage just to the right as you board, and the staff will help you find it. It felt very secure; we locked our bags, but I wouldn't have worried either way.
-
-![Luggage storage shelves on the ferry](/images/wando/ferry-luggage-storage.jpg)
