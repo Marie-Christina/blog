@@ -25,6 +25,7 @@ layout: default
   <div class="post-body">
     {{ content }}
   </div>
+  {% include comments.html %}
 </article>
 
 {% assign more = site.posts | where: "country", page.country %}
