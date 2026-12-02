@@ -4,6 +4,7 @@ subtitle: "The direct bus no app wants to show you, a night in an abalone town, 
 date: 2026-12-02
 country: south-korea
 category: Side Trips
+featured: true
 place: "Busan → Wando → Jeju"
 image: /images/wando/wando-landscape.jpg
 image_alt: "Wando harbor at sunset from Wando tower, with the Jeju ferry docked on the right"
