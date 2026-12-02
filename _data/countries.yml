@@ -1,0 +1,25 @@
+# One entry per country. A country page is created for each one at /posts/country-<slug>.html.
+# To change a country's big photo, change its `hero` (and `hero_alt`) below.
+- slug: south-korea
+  name: South Korea
+  intro: Clinic days in Seoul, a seaside food crawl in Sokcho, and the small things that make a long stay easy.
+  hero: /images/sokcho/gamja-ongsimi.jpg
+  hero_alt: Perilla-seed ongsimi soup and a giant potato pancake in Sokcho
+
+- slug: austria
+  name: Austria
+  intro: Spa towns, slow trains and alpine walks.
+  hero: /images/posts/bad-gastein-town.jpg
+  hero_alt: Bad Gastein town with snow-capped Alps in the background
+
+- slug: slovenia
+  name: Slovenia
+  intro: Lakes, forest trails and quiet villages around Bled.
+  hero: /images/posts/bled-ribno-hamlet.jpg
+  hero_alt: Ribno hamlet near Bled
+
+- slug: japan
+  name: Japan
+  intro: Temples, forest paths and city views from the hills above Kyoto.
+  hero:
+  hero_alt:

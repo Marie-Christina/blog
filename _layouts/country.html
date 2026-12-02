@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{% assign c = site.data.countries | where: "slug", page.country | first %}
+{% assign posts = site.posts | where: "country", page.country %}
+{% assign cats = posts | map: "category" | uniq | sort %}
+<div class="wrap country">
+  <h1>{{ c.name }}</h1>
+  {% if c.intro %}<p class="intro">{{ c.intro }}</p>{% endif %}
+  {% if c.hero %}<img class="country-hero" src="{{ c.hero | relative_url }}" alt="{{ c.hero_alt | escape }}">{% endif %}
+
+  <div class="tiles-head">
+    <h2>{{ posts | size }} post{% if posts.size != 1 %}s{% endif %}</h2>
+    {% if cats.size > 1 %}
+    <div class="filters" role="group" aria-label="Filter by topic">
+      <button type="button" aria-pressed="true" data-filter="">All</button>
+      {% for cat in cats %}<button type="button" aria-pressed="false" data-filter="{{ cat }}">{{ cat }}</button>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  <div class="tiles">
+    {% for post in posts %}<div data-category="{{ post.category }}">{% include tile.html post=post %}</div>{% endfor %}
+  </div>
+</div>
+<script>
+  document.querySelectorAll('.filters button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.filter;
+      document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      document.querySelectorAll('.tiles [data-category]').forEach(function (t) { t.hidden = f && t.dataset.category !== f; });
+    });
+  });
+</script>

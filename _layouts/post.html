@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign c = site.data.countries | where: "slug", page.country | first %}
+{% assign words = content | number_of_words %}
+{% assign minutes = words | divided_by: 220 | at_least: 1 %}
+<article class="post">
+  {% include kicker.html post=page %}
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+  <div class="byline">
+    <span class="avatar" aria-hidden="true">{{ site.author | slice: 0 }}</span>
+    <span>{{ site.author }}<small><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time> · {{ minutes }} min read</small></span>
+  </div>
+  {% if page.image %}
+  <figure class="post-hero">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+  </figure>
+  {% endif %}
+  {% if page.glance %}
+  <dl class="glance">
+    {% for g in page.glance %}<div><dt>{{ g.label }}</dt><dd>{{ g.value }}</dd></div>{% endfor %}
+  </dl>
+  {% endif %}
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>
+
+{% assign more = site.posts | where: "country", page.country %}
+{% if more.size > 1 and c %}
+<section class="wrap more">
+  <h2 class="section-label">More from {{ c.name }}</h2>
+  <div class="tiles">
+    {% assign shown = 0 %}
+    {% for post in more %}{% if post.url != page.url and shown < 3 %}<div>{% include tile.html post=post %}</div>{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
+  </div>
+</section>
+{% endif %}

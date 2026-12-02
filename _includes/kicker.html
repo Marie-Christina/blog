@@ -1,0 +1,2 @@
+{%- assign c = site.data.countries | where: "slug", include.post.country | first -%}
+<span class="kicker">{% if c %}{{ c.name }} · {% endif %}{{ include.post.category }}</span>

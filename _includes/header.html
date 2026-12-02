@@ -1,0 +1,14 @@
+{% assign here = page.url %}
+<header class="site-header">
+  <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <p class="site-tagline">{{ site.tagline }}</p>
+  <nav class="site-nav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/places/' | relative_url }}"{% if page.layout == 'places' or page.layout == 'country' %} aria-current="page"{% endif %}>Places</a>
+    {% for c in site.categories_menu %}
+    {% assign n = site.posts | where: "category", c.name | size %}{% if n == 0 %}{% continue %}{% endif %}
+    <a href="{{ '/' | append: c.slug | append: '/' | relative_url }}"{% if page.category_name == c.name %} aria-current="page"{% endif %}>{{ c.name }}</a>
+    {% endfor %}
+    <a href="{{ '/posts/about.html' | relative_url }}"{% if here == '/posts/about.html' %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>
