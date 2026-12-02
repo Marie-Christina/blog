@@ -6,8 +6,8 @@ published: false
 country: south-korea
 category: Side Trips
 place: "Busan → Wando → Jeju"
-image: /images/wando/ferry-deck.jpg
-image_alt: "The open deck of the ferry leaving Wando, with Wando tower on the hill"
+image: /images/wando/wando-landscape.jpg
+image_alt: "Wando harbor at sunset from Wando tower, with the Jeju ferry docked on the right"
 tags: [travel, korea, busan, wando, jeju, ferry, bus]
 glance:
   - label: "Route"
@@ -45,7 +45,10 @@ We have taken lots of intercity buses in Korea and found them lovely and well-ma
 
 Most routes to Wando show a transfer at Gwangju and take forever. But on Rome2Rio and Naver, you will find one direct route: three brief stops, no transfer, five times a day from Seobu (Sasang) station. The booking link goes to TX/T-money. Easy, right?
 
-Nope. On TX/T-money, you can't search for Seobu, Sasang or even Busan. Busan doesn't show up on the English list at all. You have to scroll all the way down to **Westbusan**. THEN, and only then, will you see the direct bus to Wando.
+Nope. On TX/T-money, you can't search for Seobu, Sasang or even Busan. Busan doesn't show up on the English list at all. You have to scroll all the way down (or type "west") to find **WestBusan**. THEN, and only then, will you see the direct bus to Wando.
+
+![TX/T-money terminal search with WestBusan in the list](/images/wando/tmoney-westbusan.jpg)
+*The magic word on TX/T-money: type "west" and WestBusan finally shows up.*
 
 **Tip:** When you can't find a route or station (which happens often), reverse search. I couldn't find the right Busan station, so I searched from Wando and loaded every place it goes. That is how I found Westbusan.
 
@@ -76,20 +79,32 @@ Wando is a very small town. It smells like abalone and the ocean (great if you l
 We stayed at [Prague Hotel](https://maps.app.goo.gl/qU5RRQZHiwB2AWpP7), which I highly recommend for the view and huge rooms.
 
 ![Sunset view over Wando harbor from our hotel balcony](/images/wando/hotel-balcony-view.jpg)
+*Sunset from our balcony at Prague Hotel. This view alone is worth the stay.*
 
 Wando is abalone paradise. Unfortunately, I don't like abalone! But you can order every abalone dish you can imagine, from abalone porridge to abalone fried rice, so try the seafood restaurants along the water if that's your thing. Don't leave without trying the loquat cider, which Wando is famous for.
 
+<div class="photo-pair" markdown="1">
 ![Fish drying in the sun on the Wando waterfront](/images/wando/seafood-drying.jpg)
+*Fish drying in the sun along the harbor. You'll smell Wando before you see it.*
+{: .photo}
 
 ![Wando loquat cider](/images/wando/loquat-cider.jpg)
+*Loquat cider, Wando's local specialty. Sweet, fizzy and very good on a balcony.*
+{: .photo}
+</div>
 
 The one thing you shouldn't miss is Wando tower. The little monorail car up is so cute, and the views are unbeatable at sunset.
 
+<div class="photo-pair" markdown="1">
 ![Wando tower on the hill](/images/wando/wando-tower.jpg)
+*Wando tower, up on the hill above town.*
+{: .photo}
 
 ![The yellow monorail car up to Wando tower](/images/wando/wando-tower-monorail.jpg)
+*The little yellow monorail that takes you up. So cute.*
+{: .photo}
+</div>
 
-![Wando harbor and islands at sunset, with the Jeju ferry docked](/images/wando/wando-landscape.jpg)
 
 Would we go back? Absolutely. My husband loved the small fishing-town vibe, and we'd love to try more restaurants and seaside cafes. The seaweed museum was under construction while we were there, so that's on the list too, along with the Wando International Seaweed Expo. A preview expo ran May 2 to 7, 2026, and drew about 187,000 visitors. The full expo is planned for April 21 to May 14, 2028. Next time, I also want to take the small ferries out to the islands we could see from our balcony and cycle them.
 
@@ -100,7 +115,14 @@ Hanil Express runs the ferry, leaving Wando at 2:30 am, 9:20 am and 3:00 pm, wit
 We booked at the terminal, and you'll need your passport to buy tickets. The ticket office was sometimes closed and we had to go back a few times, but once they sent us up to the operations office, and the staff there got us tickets. They were incredibly nice. Going in person won again, and I think we were among the only foreigners on board!
 
 ![The open deck of the ferry leaving Wando, with Wando tower on the hill](/images/wando/ferry-deck.jpg)
-
-This was MUCH better than flying. The scenery is lovely, and the Korean ferry experience is different from anywhere else. With a regular ticket, you join everyone in big shared rooms where you just sit on the floor. There is luggage storage just to the right as you board, and the staff will help you find it. It felt very secure; we locked our bags, but I wouldn't have worried either way.
+*Leaving Wando on the morning ferry. You can spot the tower on the hill.*
 
 ![Luggage storage shelves on the ferry](/images/wando/ferry-luggage-storage.jpg)
+*Luggage storage, just to the right as you board.*
+{: .photo-left}
+
+This was MUCH better than flying. The scenery is lovely, and the Korean ferry experience is different from anywhere else. With a regular ticket, you join everyone in big shared floor rooms, or you can book a smaller private room. There is luggage storage just to the right as you board, and the staff will help you find it. It felt very secure; we locked our bags, but I wouldn't have worried either way.
+
+There's a small dining area with a Starbucks and a noodle shop that also sells drinks and beer, and we found a seat the whole time. Lots of people bring their own snacks and eat them in the shared floor rooms. There's also chair seating inside where you can watch whatever movie they decide to play (Spider-Man was on during our crossing).
+
+Our crossing was very smooth and easy, and we really enjoyed just milling around on the deck. In bad weather, though, I could see it getting crowded. The ferry is big, but most people were outside because of the nice weather, and if they all went inside, it could get a little squished.
