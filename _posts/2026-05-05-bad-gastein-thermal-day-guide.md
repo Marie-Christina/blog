@@ -5,8 +5,8 @@ date: 2026-05-05
 country: austria
 category: Side Trips
 place: "Bad Gastein"
-image: /images/posts/bad-gastein-town.jpg
-image_alt: "Bad Gastein town with snow-capped Alps in the background"
+image: /images/posts/bad-gastein-cover.jpg
+image_alt: "Belle Époque hotels on Bad Gastein's hillside under snow-dusted peaks"
 featured: true
 tags: [travel, austria, bad gastein, thermal spa, mountains, trains]
 glance:
