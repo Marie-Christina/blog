@@ -24,7 +24,9 @@ glance:
 
 Getting from Busan to Wando should be easy. Wando has a ferry to Jeju, one of the biggest tourist spots in Korea, so surely the bus is easy to find. It isn't. But once you know the tricks, it's a fun side quest, and Wando turned out to be one of my favorite small towns in Korea. The trick that saved us at every step was surprisingly low-tech: go in person.
 
-**The short version**
+<div class="callout" markdown="1">
+The short version
+{: .callout-title}
 
 - **Bus:** Sasang (Seobu Bus Terminal, 사상 서부터미널) to Wando (완도), Kumho Express, 5 times daily
     - Premium: 9:30 am and 3:00 pm, about 4h15m, ₩60,100 per adult
@@ -32,6 +34,7 @@ Getting from Busan to Wando should be easy. Wando has a ferry to Jeju, one of th
 - **Tickets:** buy at the station, unless you have a Korean credit card
 - **Ferry:** Wando to Jeju with Hanil Express, 2:30 am, 9:20 am and 3:00 pm (fewer sailings on weekends), about 2h40m. Bring your passport.
 - **Stay:** [Prague Hotel](https://maps.app.goo.gl/qU5RRQZHiwB2AWpP7), walking distance to the ferry
+</div>
 
 ## Why not just fly?
 
@@ -52,7 +55,12 @@ Nope. On TX/T-money, you can't search for Seobu, Sasang or even Busan. Busan doe
 ![TX/T-money terminal search with WestBusan in the list](/images/wando/tmoney-westbusan.jpg)
 *The magic word on TX/T-money: type "west" and WestBusan finally shows up.*
 
-**Tip:** When you can't find a route or station (which happens often), reverse search. I couldn't find the right Busan station, so I searched from Wando and loaded every place it goes. That is how I found Westbusan.
+<div class="callout" markdown="1">
+Tip: reverse search
+{: .callout-title}
+
+When you can't find a route or station (which happens often), reverse search. I couldn't find the right Busan station, so I searched from Wando and loaded every place it goes. That is how I found Westbusan.
+</div>
 
 ## If you can't get the direct bus
 
@@ -64,25 +72,18 @@ The next problem was payment. As of 2026, TX/T-money only takes Korean cards. Af
 
 The station was easy. I bought our tickets a few days ahead, we got to choose our seats, and there were signs to the platforms and plenty of English-speaking staff. The bus had lots of open seats, so you could probably buy on the day.
 
-## When online fails, go in person
+<div class="callout" markdown="1">
+When online fails, go in person
+{: .callout-title}
 
-> This became our rule for the whole trip. Online tools in Korea can be frustrating, if not impossible, without a Korean card or phone number. Honestly, the easiest thing is to walk into the station, terminal or office and ask. Everyone we met was helpful and made sure we had everything in order.
+This became our rule for the whole trip. Online tools in Korea can be frustrating, if not impossible, without a Korean card or phone number. Honestly, the easiest thing is to walk into the station, terminal or office and ask. Everyone we met was helpful and made sure we had everything in order.
+</div>
 
 ## The ride
 
 There are two types of bus. The premium buses (9:30 am and 3:00 pm) take about 4h15m and cost ₩60,100. The three standard buses make more stops, take about 5h40m and cost ₩42,200.
 
 Ours was a limousine bus with big, comfy reclining seats. There's one rest stop, but you only get 10 minutes: enough for the bathroom, not for hot food. The scenery is mostly highway, but it's quick and direct. Wando is the end of the line, so you can't miss your stop, and the small bus station is right in the middle of town.
-
-## A one-night plan for Wando
-
-1. Take the 9:30 am premium bus from Sasang and arrive in Wando around 1:45 pm.
-2. Drop your bags at the hotel.
-3. Stroll the waterfront. Grab a coffee or a snack at [Venezia Coffee](https://maps.app.goo.gl/Co3xpQYjhiEAcvsp8) or I'm Bean, check out the seafood drying in the sun, and take in the harbor views.
-4. Stop at the [Wandonesia](https://www.google.com/maps/place/%EC%99%84%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84/data=!3m1!4b1!4m7!3m6!1s0x3572e5a6c02b6539:0x10468bf75570fe93!5m2!4m1!1i2!16s%2Fg%2F1tj7bz4x) gift shop for cute stickers, local beer and snacks, and postcards.
-5. Before sunset, ride the monorail up to Wando tower. Have some abalone bread and loquat juice, and if you're feeling wild, try the little zipline.
-6. Have dinner at a local seafood restaurant.
-7. In the morning, grab coffee at a cafe across from the ferry terminal, then catch the morning ferry to Jeju.
 
 ## Wando: stay a night (or a few)
 
@@ -119,6 +120,19 @@ The one thing you shouldn't miss is Wando tower. The little monorail car up is s
 
 
 Would we go back? Absolutely. My husband loved the small fishing-town vibe, and we'd love to try more restaurants and seaside cafes. The seaweed museum was under construction while we were there, so that's on the list too, along with the Wando International Seaweed Expo. A preview expo ran May 2 to 7, 2026, and drew about 187,000 visitors. The full expo is planned for April 21 to May 14, 2028. Next time, I also want to take the small ferries out to the islands we could see from our balcony and cycle them.
+
+<div class="callout" markdown="1">
+A one-night plan for Wando
+{: .callout-title}
+
+1. Take the 9:30 am premium bus from Sasang and arrive in Wando around 1:45 pm.
+2. Drop your bags at the hotel.
+3. Stroll the waterfront. Grab a coffee or a snack at [Venezia Coffee](https://maps.app.goo.gl/Co3xpQYjhiEAcvsp8) or I'm Bean, check out the seafood drying in the sun, and take in the harbor views.
+4. Stop at the [Wandonesia](https://www.google.com/maps/place/%EC%99%84%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84/data=!3m1!4b1!4m7!3m6!1s0x3572e5a6c02b6539:0x10468bf75570fe93!5m2!4m1!1i2!16s%2Fg%2F1tj7bz4x) gift shop for cute stickers, local beer and snacks, and postcards.
+5. Before sunset, ride the monorail up to Wando tower. Have some abalone bread and loquat juice, and if you're feeling wild, try the little zipline.
+6. Have dinner at a local seafood restaurant.
+7. In the morning, grab coffee at a cafe across from the ferry terminal, then catch the morning ferry to Jeju.
+</div>
 
 ## The ferry to Jeju
 

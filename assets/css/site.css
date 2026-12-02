@@ -131,3 +131,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.015
   .post-body p.photo-right { float: right; width: 36%; margin: 6px 0 14px 26px; }
   .post-body p.photo-left em, .post-body p.photo-right em { text-align: left; }
 }
+
+/* Callout boxes in posts: tips, itineraries and short summaries. Use <div class="callout" markdown="1"> in a post. */
+.post-body .callout { background: var(--soft); border-left: 3px solid var(--accent); border-radius: 6px; padding: 18px 22px 2px; margin: 8px 0 28px; clear: both; }
+.post-body .callout > p:first-child { margin-bottom: 10px; }
+.post-body .callout-title { font: 600 13px/1.4 var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.post-body blockquote { margin: 0 0 24px; padding: 2px 0 2px 18px; border-left: 3px solid var(--rule); color: var(--muted); }
